@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NIKI Beauty Bar — Concept Website</title>
+<meta name="description" content="A bilingual website concept for NIKI Beauty Bar in Coral Gables, Miami.">
+<style>
+:root{--ink:#201b1a;--muted:#756d68;--cream:#f8f4ef;--rose:#d8aaa0;--rose2:#ead4cd;--white:#fffdfb;--line:#e8ded7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+header{height:78px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:#f8f4efed;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:22px}.logo{font-family:Georgia,serif;font-size:25px;letter-spacing:.16em}.logo small{display:block;font:9px Arial;letter-spacing:.38em;text-align:center;margin-top:4px}
+.links{display:flex;gap:28px;font-size:12px;letter-spacing:.09em;text-transform:uppercase}.right{display:flex;gap:12px;align-items:center}
+.lang{border:0;background:transparent;font-size:12px;cursor:pointer;padding:10px}.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:white;padding:15px 22px;font-size:11px;letter-spacing:.13em;text-transform:uppercase;border:1px solid var(--ink);transition:.2s}.btn:hover{background:transparent;color:var(--ink)}.btn.light{background:transparent;color:var(--ink)}.btn.light:hover{background:var(--ink);color:white}
+.hero{min-height:640px;display:grid;grid-template-columns:1.05fr .95fr;align-items:stretch;background:var(--rose2)}
+.hero-copy{padding:100px max(42px,calc((100vw - 1160px)/2)) 85px max(42px,calc((100vw - 1160px)/2));display:flex;flex-direction:column;justify-content:center}
+.kicker{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:#76615b}.hero h1{font:clamp(54px,7vw,92px)/.98 Georgia,serif;font-weight:400;letter-spacing:-.045em;margin:25px 0}.hero p{max-width:440px;color:#615652;line-height:1.8;font-size:15px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero-art{position:relative;min-height:500px;background:linear-gradient(150deg,#b98e82,#e6c9bd 50%,#8e6e64);overflow:hidden}
+.hero-art:before{content:"";position:absolute;inset:8% 9%;border:1px solid #ffffff80}
+.art-circle{position:absolute;width:65%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f6e5da,#c89587 60%,#815d54);left:18%;top:14%;box-shadow:30px 35px 80px #60463d55}
+.art-shape{position:absolute;width:44%;height:72%;left:29%;bottom:-8%;border-radius:48% 48% 0 0;background:linear-gradient(90deg,#7a5950,#d7a99b 45%,#875f56);opacity:.8}
+.art-caption{position:absolute;bottom:45px;left:12%;color:#fff;font:italic 24px Georgia}
+.intro{padding:105px 0;text-align:center}.intro h2,.section-head h2{font:clamp(38px,5vw,58px)/1.05 Georgia,serif;font-weight:400;margin:18px auto}.intro p{max-width:650px;margin:20px auto;color:var(--muted);line-height:1.9}
+.services{padding:82px 0;background:var(--white)}.section-head{text-align:center;margin-bottom:42px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{min-height:245px;padding:30px;background:var(--cream);display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--line)}.num{font:italic 14px Georgia;color:#a17c72}.card h3{font:32px Georgia;font-weight:400;margin:30px 0 10px}.card p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;min-height:480px}.split-art{background:linear-gradient(145deg,#d7b2a6,#8f6d63);position:relative;overflow:hidden}.split-art:after{content:"N";position:absolute;font:420px Georgia;color:#ffffff30;left:25%;top:-30px}.split-copy{padding:85px clamp(35px,8vw,110px);display:flex;flex-direction:column;justify-content:center}.split-copy h2{font:clamp(38px,4vw,54px) Georgia;font-weight:400;margin:18px 0}.split-copy p{line-height:1.9;color:var(--muted);font-size:14px}
+.visit{padding:95px 0;text-align:center}.visit h2{font:52px Georgia;font-weight:400;margin:15px}.visit p{color:var(--muted);line-height:1.8}.visit .btn{margin-top:15px}
+footer{background:var(--ink);color:#f8f4ef;padding:42px 0}.foot{display:flex;justify-content:space-between;gap:25px;align-items:center}.foot p{font-size:12px;color:#c8bdb7;line-height:1.7}
+.note{background:#fff2d9;color:#725323;padding:12px 18px;text-align:center;font-size:11px;letter-spacing:.04em}
+@media(max-width:760px){.links{display:none}.hero{grid-template-columns:1fr}.hero-copy{padding:75px 28px}.hero-art{min-height:390px}.grid{grid-template-columns:1fr}.split{grid-template-columns:1fr}.split-art{min-height:300px}.split-copy{padding:65px 28px}.intro{padding:75px 0}.foot{flex-direction:column;align-items:flex-start}.logo{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="note">UNOFFICIAL WEBSITE CONCEPT · CREATED FOR PRESENTATION ONLY · NOT AFFILIATED WITH NIKI BEAUTY BAR</div>
+<header><div class="wrap nav">
+<a class="logo" href="#">NIKI<small>BEAUTY BAR</small></a>
+<nav class="links"><a href="#experience" data-en="Experience" data-es="Experiencia">Experience</a><a href="#services" data-en="Services" data-es="Servicios">Services</a><a href="#visit" data-en="Find us" data-es="Ubicación">Find us</a></nav>
+<div class="right"><button class="lang" id="language">ES / EN</button><a class="btn" href="tel:+17867813061" data-en="Call to book" data-es="Llamar para reservar">Call to book</a></div>
+</div></header>
+<main>
+<section class="hero">
+<div class="hero-copy"><span class="kicker" data-en="CORAL GABLES · MIAMI" data-es="CORAL GABLES · MIAMI">CORAL GABLES · MIAMI</span>
+<h1 data-en="Your moment.<br>Your beauty." data-es="Tu momento.<br>Tu belleza.">Your moment.<br>Your beauty.</h1>
+<p data-en="A little pause in your day, made for you. Discover nails, beauty and thoughtful details at NIKI Beauty Bar." data-es="Una pausa en tu día, hecha para ti. Descubre uñas, belleza y detalles especiales en NIKI Beauty Bar.">A little pause in your day, made for you. Discover nails, beauty and thoughtful details at NIKI Beauty Bar.</p>
+<div class="actions"><a class="btn" href="tel:+17867813061" data-en="Book by phone" data-es="Reservar por teléfono">Book by phone</a><a class="btn light" href="#services" data-en="Explore services" data-es="Ver servicios">Explore services</a></div></div>
+<div class="hero-art"><div class="art-circle"></div><div class="art-shape"></div><div class="art-caption">Nails & coffee</div></div>
+</section>
+<section class="intro wrap" id="experience"><span class="kicker" data-en="THE NIKI EXPERIENCE" data-es="LA EXPERIENCIA NIKI">THE NIKI EXPERIENCE</span><h2 data-en="Beauty, with a little more care." data-es="Belleza, con un poco más de cuidado.">Beauty, with a little more care.</h2><p data-en="A welcoming space on Miracle Mile for your next manicure, pedicure or beauty refresh. Enjoy a relaxed visit, thoughtful service and coffee while you take a moment for yourself." data-es="Un espacio acogedor en Miracle Mile para tu próxima manicura, pedicura o momento de belleza. Disfruta de una visita relajada, atención especial y café mientras te dedicas un momento.">A welcoming space on Miracle Mile for your next manicure, pedicure or beauty refresh. Enjoy a relaxed visit, thoughtful service and coffee while you take a moment for yourself.</p></section>
+<section class="services" id="services"><div class="wrap"><div class="section-head"><span class="kicker" data-en="WHAT WE OFFER" data-es="NUESTROS SERVICIOS">WHAT WE OFFER</span><h2 data-en="Your beauty ritual." data-es="Tu ritual de belleza.">Your beauty ritual.</h2></div>
+<div class="grid">
+<article class="card"><span class="num">01</span><div><h3 data-en="Manicure" data-es="Manicura">Manicure</h3><p data-en="From essential nail care to gel polish and nail enhancements." data-es="Desde el cuidado esencial de uñas hasta esmalte en gel y extensiones.">From essential nail care to gel polish and nail enhancements.</p></div></article>
+<article class="card"><span class="num">02</span><div><h3 data-en="Pedicure" data-es="Pedicura">Pedicure</h3><p data-en="A considered reset for your feet, with classic and enhanced options." data-es="Un momento de cuidado para tus pies, con opciones clásicas y especiales.">A considered reset for your feet, with classic and enhanced options.</p></div></article>
+<article class="card"><span class="num">03</span><div><h3 data-en="Lash & brows" data-es="Pestañas y cejas">Lash & brows</h3><p data-en="Beauty services designed to complement your everyday look." data-es="Servicios de belleza para complementar tu estilo diario.">Beauty services designed to complement your everyday look.</p></div></article>
+</div></div></section>
+<section class="split"><div class="split-art"></div><div class="split-copy"><span class="kicker" data-en="A LITTLE PAUSE" data-es="UN MOMENTO PARA TI">A LITTLE PAUSE</span><h2 data-en="Nails, coffee<br>& good energy." data-es="Uñas, café<br>y buena energía.">Nails, coffee<br>& good energy.</h2><p data-en="Make your appointment part of the day you look forward to. Visit us on Miracle Mile in Coral Gables." data-es="Haz de tu cita ese momento del día que esperas con ganas. Visítanos en Miracle Mile, Coral Gables.">Make your appointment part of the day you look forward to. Visit us on Miracle Mile in Coral Gables.</p><a class="btn light" href="https://nikibeautybar.com/sucursales/niki-beauty-coral-gables/" target="_blank" rel="noopener" data-en="View current website" data-es="Ver sitio actual">View current website</a></div></section>
+<section class="visit" id="visit"><span class="kicker" data-en="COME SAY HELLO" data-es="VEN A VISITARNOS">COME SAY HELLO</span><h2>NIKI Beauty Bar</h2><p>40 Miracle Mile, Coral Gables, FL 33134<br>+1 (786) 781-3061<br><span data-en="Monday–Saturday: 10 AM–8 PM · Sunday: 11 AM–7 PM" data-es="Lunes–sábado: 10:00–20:00 · Domingo: 11:00–19:00">Monday–Saturday: 10 AM–8 PM · Sunday: 11 AM–7 PM</span></p><a class="btn" href="tel:+17867813061" data-en="Call to book" data-es="Llamar para reservar">Call to book</a></section>
+</main>
+<footer><div class="wrap foot"><a class="logo" href="#">NIKI<small>BEAUTY BAR</small></a><p>Independent concept by Webwright Studio.<br>All business details are presented for demonstration and should be confirmed by the business.</p></div></footer>
+<script>
+let spanish=false;document.getElementById('language').addEventListener('click',()=>{spanish=!spanish;document.documentElement.lang=spanish?'es':'en';document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=spanish?el.dataset.es:el.dataset.en;});});
+</script>
+</body></html>
